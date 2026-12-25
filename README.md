@@ -2,6 +2,8 @@
 
 ![Version 0.9.3](https://img.shields.io/badge/version-0.9.3-111827)
 ![License MIT](https://img.shields.io/badge/license-MIT-16a34a)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-antoinedsh-salestouch-0c081340/badge.svg)](https://www.tensorblock.co/mcp/servers/github-antoinedsh-salestouch-0c081340)
+
 
 **LinkedIn outreach for AI agents.** SalesTouch is a LinkedIn MCP connecting Claude, Codex,
 ChatGPT, Cursor, and other MCP-compatible agents to LinkedIn search, research,
